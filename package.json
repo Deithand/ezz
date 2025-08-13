@@ -1,0 +1,20 @@
+{
+  "name": "ezsoft",
+  "private": true,
+  "version": "0.1.0",
+  "scripts": {
+    "dev": "concurrently -n api,web \"pnpm --filter=./apps/api dev\" \"pnpm --filter=./apps/web dev\"",
+    "build": "pnpm --filter ./apps/api build && pnpm --filter ./apps/web build",
+    "test": "pnpm -r --workspace-root=false test",
+    "lint": "eslint . --ext ts,tsx,js"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.0",
+    "eslint": "^8.56.0",
+    "@typescript-eslint/eslint-plugin": "^6.15.0",
+    "@typescript-eslint/parser": "^6.15.0",
+    "prettier": "^3.1.0",
+    "eslint-config-prettier": "^9.0.0",
+    "typescript": "^5.3.0"
+  }
+}
