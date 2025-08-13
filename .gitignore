@@ -1,0 +1,8 @@
+node_modules
+pnpm-lock.yaml
+dist
+build
+.env
+uploads
+.DS_Store
+apps/api/test/uploads
